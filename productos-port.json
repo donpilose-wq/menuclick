@@ -442,7 +442,7 @@
   {
     "nome": "Bondiola",
     "descricao": "Precio Por kilo",
-    "preco": "58000",
+    "preco": "60000",
     "imagem": "img/bondiola.jpeg",
     "categoria": "Por Kilo",
     "id": "prod0056"
@@ -466,7 +466,7 @@
   {
     "nome": "matambre enrollado ",
     "descricao": "matambre enrollado ",
-    "preco": "58000",
+    "preco": "60000",
     "imagem": "img/mataporuno.jpg",
     "categoria": "Por Kilo",
     "id": "prod0059"
