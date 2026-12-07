@@ -442,7 +442,7 @@
   {
     "nombre": "Bondiola",
     "descripcion": "Precio Por kilo",
-    "precio": "58000",
+    "precio": "60000",
     "imagen": "img/bondiola.jpeg",
     "categoria": "Por Kilo",
     "id": "prod0056"
@@ -456,7 +456,7 @@
     "id": "prod0057"
   },
   {
-    "nombre": "Mila berenjena",
+    "nombre": "Milanesa de berenjena con queso",
     "descripcion": "por unidad ",
     "precio": "3000",
     "imagen": "img/milberen.jpg",
@@ -466,7 +466,7 @@
   {
     "nombre": "Matambre enrollado",
     "descripcion": "matambre enrollado",
-    "precio": "58000",
+    "precio": "60000",
     "imagen": "img/mataporuno.jpg",
     "categoria": "Por Kilo",
     "id": "prod0059"
