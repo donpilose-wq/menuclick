@@ -42,7 +42,7 @@
   {
     "nombre": "Asado con guarnición",
     "descripcion": "Corte clásico a la parrilla con guarnición",
-    "precio": "20000",
+    "precio": "22000",
     "imagen": "img/asadocg.jpg",
     "categoria": "Porción 🍽️",
     "id": "prod0006"
@@ -50,7 +50,7 @@
   {
     "nombre": "Vacío con guarnición",
     "descripcion": "Vacío al horno o parrilla con guarnición",
-    "precio": "20000",
+    "precio": "22000",
     "imagen": "img/vaciocgu.jpg",
     "categoria": "Porción 🍽️",
     "id": "prod0007"
@@ -58,7 +58,7 @@
   {
     "nombre": "Bondiola con guarnición",
     "descripcion": "Bondiola tierna al horno con guarnición",
-    "precio": "20000",
+    "precio": "22000",
     "imagen": "img/bommdicguar.jpg",
     "categoria": "Porción 🍽️",
     "id": "prod0008"
@@ -66,7 +66,7 @@
   {
     "nombre": "Matambre con guarnición",
     "descripcion": "Matambre tierno con guarnición o\nMatambre enrollado con guarnición ",
-    "precio": "18000",
+    "precio": "22000",
     "imagen": "img/mataguar.jpg",
     "categoria": "Porción 🍽️",
     "id": "prod0009"
@@ -74,7 +74,7 @@
   {
     "nombre": "Milanesa con guarnición",
     "descripcion": "De carne o pollo con acompañamiento a elección",
-    "precio": "17000",
+    "precio": "18000",
     "imagen": "img/milaconguarnicion.jpeg",
     "categoria": "Porción 🍽️",
     "id": "prod0010"
@@ -82,7 +82,7 @@
   {
     "nombre": "Suprema con guarnición",
     "descripcion": "Suprema de pollo con acompañamiento",
-    "precio": "17000",
+    "precio": "18000",
     "imagen": "img/supreg.png",
     "categoria": "Porción 🍽️",
     "id": "prod0011"
@@ -90,7 +90,7 @@
   {
     "nombre": "Milanesa napolitana con guarnición",
     "descripcion": "Milanesa con salsa, jamón y queso",
-    "precio": "18000",
+    "precio": "20000",
     "imagen": "img/milanp.jpg",
     "categoria": "Porción 🍽️",
     "id": "prod0012"
@@ -98,7 +98,7 @@
   {
     "nombre": "Suprema napolitana con guarnición",
     "descripcion": "Suprema con salsa, jamón y queso",
-    "precio": "19000",
+    "precio": "20000",
     "imagen": "img/sunapo.jpg",
     "categoria": "Porción 🍽️",
     "id": "prod0013"
@@ -106,7 +106,7 @@
   {
     "nombre": "Filet con guarnición",
     "descripcion": "Filet de merluza con acompañamiento",
-    "precio": "17000",
+    "precio": "18000",
     "imagen": "img/fielmromana.jpg",
     "categoria": "Porción 🍽️",
     "id": "prod0014"
@@ -114,7 +114,7 @@
   {
     "nombre": "Escalope con guarnición",
     "descripcion": "Escalope de carne al horno con acompañamiento",
-    "precio": "17000",
+    "precio": "18000",
     "imagen": "img/escacguar.jpg",
     "categoria": "Porción 🍽️",
     "id": "prod0015"
@@ -122,7 +122,7 @@
   {
     "nombre": "Tarta de jamón y queso",
     "descripcion": "Porción de tarta casera",
-    "precio": "9500",
+    "precio": "10500",
     "imagen": "img/tarjyq.png",
     "categoria": "Porción 🍽️",
     "id": "prod0016"
@@ -130,7 +130,7 @@
   {
     "nombre": "Tarta de pollo",
     "descripcion": "Porción de tarta de pollo casera",
-    "precio": "9500",
+    "precio": "10500",
     "imagen": "img/tartapolo.png",
     "categoria": "Porción 🍽️",
     "id": "prod0017"
@@ -138,7 +138,7 @@
   {
     "nombre": "Torta de acelga",
     "descripcion": "Porción de tarta de acelga casera",
-    "precio": "9500",
+    "precio": "10500",
     "imagen": "img/taracelg.png",
     "categoria": "Porción 🍽️",
     "id": "prod0018"
@@ -146,7 +146,7 @@
   {
     "nombre": "Tarta de zapallito",
     "descripcion": "Porción de tarta de zapallito casera",
-    "precio": "9500",
+    "precio": "10500",
     "imagen": "img/tarzapalli.jpg",
     "categoria": "Porción 🍽️",
     "id": "prod0019"
@@ -154,7 +154,7 @@
   {
     "nombre": "Tortilla de papa",
     "descripcion": "Tortilla clásica de papa",
-    "precio": "10000",
+    "precio": "11000",
     "imagen": "img/tortilladepapa.jpeg",
     "categoria": "Porción 🍽️",
     "id": "prod0020"
@@ -162,7 +162,7 @@
   {
     "nombre": "Tortilla de acelga",
     "descripcion": "Tortilla verde de acelga",
-    "precio": "10000",
+    "precio": "11000",
     "imagen": "img/taracel.png",
     "categoria": "Porción 🍽️",
     "id": "prod0021"
@@ -193,7 +193,7 @@
   },
   {
     "nombre": "Papas al horno",
-    "descripcion": "Guarnición\nchica 7000, mediana 8000, grande 9000",
+    "descripcion": "Guarnición\nchica 8000, mediana 10000, grande 12000",
     "precio": "8000",
     "imagen": "img/ppapahorno.jpg",
     "categoria": "Guarniciones 🥗",
@@ -201,7 +201,7 @@
   },
   {
     "nombre": "Puré de papas",
-    "descripcion": "Guarnición clásica\nchica 7000, mediana 8000, grande 9000",
+    "descripcion": "Guarnición clásica\nchica 8000, mediana 10000, grande 12000",
     "precio": "8000",
     "imagen": "img/puregar.png",
     "categoria": "Guarniciones 🥗",
@@ -209,7 +209,7 @@
   },
   {
     "nombre": "Puré de calabaza",
-    "descripcion": "Guarnición de calabaza\nchica 7000, mediana 8000, grande 9000",
+    "descripcion": "Guarnición de calabaza\nchica 8000, mediana 10000, grande 12000",
     "precio": "8000",
     "imagen": "img/cala.jpg",
     "categoria": "Guarniciones 🥗",
@@ -217,7 +217,7 @@
   },
   {
     "nombre": "Ensalada Rusa",
-    "descripcion": "Ensalada Rusa\nchica 7000, mediana 8000, grande 9000",
+    "descripcion": "Ensalada Rusa\nchica 8000, mediana 10000, grande 12000",
     "precio": "8000",
     "imagen": "img/larusi.png",
     "categoria": "Guarniciones 🥗",
@@ -234,7 +234,7 @@
   {
     "nombre": "Lengua a la vinagreta",
     "descripcion": "comida por kilo",
-    "precio": "42000",
+    "precio": "44000",
     "imagen": "img/lenguavinagreta.jpeg",
     "categoria": "Por Kilo",
     "id": "prod0030"
@@ -242,7 +242,7 @@
   {
     "nombre": "Morrones a la vinagreta",
     "descripcion": "comida por kilo",
-    "precio": "34000",
+    "precio": "42000",
     "imagen": "img/morron.png",
     "categoria": "Por Kilo",
     "id": "prod0031"
@@ -250,7 +250,7 @@
   {
     "nombre": "Berenjenas a la vinagreta",
     "descripcion": "comida por kilo",
-    "precio": "34000",
+    "precio": "42000",
     "imagen": "img/berenje.jpg",
     "categoria": "Por Kilo",
     "id": "prod0032"
@@ -265,8 +265,8 @@
   },
   {
     "nombre": "Sándwich Vacio con fritas",
-    "descripcion": "Con lechuga, tomate, huevo, cebolla y mayonesa $17000 o solo 16000",
-    "precio": "17000",
+    "descripcion": "Con lechuga, tomate, huevo, cebolla y mayonesa $18000 o solo 17000",
+    "precio": "18000",
     "imagen": "img/vaioosan.jpg",
     "categoria": "Sándwiches 🥪",
     "id": "prod0034"
@@ -313,32 +313,32 @@
   },
   {
     "nombre": "Sándwich Milanesa con fritas",
-    "descripcion": "Con lechuga, tomate, huevo, cebolla y mayonesa 17000. Solo 16000",
-    "precio": "17000",
+    "descripcion": "Con lechuga, tomate, huevo, cebolla y mayonesa 18000. Solo 17000",
+    "precio": "18000",
     "imagen": "img/IMG_1098.jpeg",
     "categoria": "Sándwiches 🥪",
     "id": "prod0040"
   },
   {
     "nombre": "Sándwich Matambre con fritas",
-    "descripcion": "Con lechuga, tomate, huevo, cebolla y mayonesa $17000 o solo 16000",
-    "precio": "17000",
+    "descripcion": "Con lechuga, tomate, huevo, cebolla y mayonesa $18000 o solo 17000",
+    "precio": "18000",
     "imagen": "img/sanmatamb.jpg",
     "categoria": "Sándwiches 🥪",
     "id": "prod0041"
   },
   {
     "nombre": "Sandwich Bondiola con fritas",
-    "descripcion": "Con lechuga, tomate, huevo, cebolla y mayonesa $17000 o solo 16000",
-    "precio": "17000",
+    "descripcion": "Con lechuga, tomate, huevo, cebolla y mayonesa $18000 o solo 17000",
+    "precio": "18000",
     "imagen": "img/.jpg",
     "categoria": "Sándwiches 🥪",
     "id": "prod0042"
   },
   {
     "nombre": "Sándwich Pollo con fritas",
-    "descripcion": "Con lechuga, tomate, huevo, cebolla y mayonesa $17000 o solo 16000",
-    "precio": "17000",
+    "descripcion": "Con lechuga, tomate, huevo, cebolla y mayonesa $18000 o solo 17000",
+    "precio": "18000",
     "imagen": "img/sandwpollo.jpg",
     "categoria": "Sándwiches 🥪",
     "id": "prod0043"
@@ -346,7 +346,7 @@
   {
     "nombre": "Asado por kilo",
     "descripcion": "comida por kilo",
-    "precio": "58000",
+    "precio": "60000",
     "imagen": "img/Captura de pantalla 2025-10-29 165103.png",
     "categoria": "Por Kilo",
     "id": "prod0044"
@@ -354,7 +354,7 @@
   {
     "nombre": "Vacio por kilo",
     "descripcion": "comida por kilo",
-    "precio": "58000",
+    "precio": "60000",
     "imagen": "img/vaciok.png",
     "categoria": "Por Kilo",
     "id": "prod0045"
@@ -362,7 +362,7 @@
   {
     "nombre": "Matambre por kilo",
     "descripcion": "comida por kilo",
-    "precio": "58000",
+    "precio": "60000",
     "imagen": "img/IMG_1041.jpeg",
     "categoria": "Por Kilo",
     "id": "prod0046"
@@ -370,7 +370,7 @@
   {
     "nombre": "1/2 Pollo (solo)",
     "descripcion": "comida por kilo",
-    "precio": "25000",
+    "precio": "28000",
     "imagen": "img/pollogran.jpg",
     "categoria": "Por Kilo",
     "id": "prod0047"
@@ -378,7 +378,7 @@
   {
     "nombre": "Pollo entero (solo)",
     "descripcion": "comida por kilo",
-    "precio": "30000",
+    "precio": "35000",
     "imagen": "img/pollogran.jpg",
     "categoria": "Por Kilo",
     "id": "prod0048"
@@ -386,7 +386,7 @@
   {
     "nombre": "ESCALOPE",
     "descripcion": "comida por kilo",
-    "precio": "50000",
+    "precio": "60000",
     "imagen": "img/escalope.jpeg",
     "categoria": "Por Kilo",
     "id": "prod0049"
@@ -402,7 +402,7 @@
   {
     "nombre": "Chori o Morci",
     "descripcion": "por unidad",
-    "precio": "7000",
+    "precio": "8000",
     "imagen": "img/mosi.png",
     "categoria": "Por Unidad",
     "id": "prod0051"
@@ -410,23 +410,23 @@
   {
     "nombre": "Mila o Suprema ",
     "descripcion": "por unidad",
-    "precio": "13000",
+    "precio": "14000",
     "imagen": "img/milaconguarnicion.jpeg",
     "categoria": "Por Unidad",
     "id": "prod0052"
   },
   {
     "nombre": "Ensalada a elección ",
-    "descripcion": "Lechuga, tomate, remolacha, zanahoria, huevo, chaucha, pepino, arroz, cebolla\nchica 7000, mediana 8000, grande 9000",
+    "descripcion": "Lechuga, tomate, remolacha, zanahoria, huevo, chaucha, pepino, arroz, cebolla\nchica 8000, mediana 10000, grande 12000",
     "precio": "8000",
     "imagen": "img/guarniciones.jpeg",
     "categoria": "Guarniciones 🥗",
     "id": "prod0053"
   },
   {
-    "nombre": "Torreja de Acelga",
-    "descripcion": "Torreja de Acelga",
-    "precio": "5000",
+    "nombre": "Croqueta de Acelga",
+    "descripcion": "Croqueta de Acelga",
+    "precio": "6000",
     "imagen": "img/torre.jpg",
     "categoria": "Por Unidad",
     "id": "prod0054"
@@ -450,7 +450,7 @@
   {
     "nombre": "Pollo entero con guarnición",
     "descripcion": "Con guarnición a elección para 4 personas",
-    "precio": "37000",
+    "precio": "40000",
     "imagen": "img/pentero.jpg",
     "categoria": "Por Kilo",
     "id": "prod0057"
