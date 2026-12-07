@@ -34,7 +34,7 @@
   {
     "nome": "1/4 dePollo con guarnición",
     "descricao": "Pechuga de pollo a la plancha con acompañamiento a elección",
-    "preco": "16000",
+    "preco": "18000",
     "imagem": "img/ppolli.jpg",
     "categoria": "Porción 🍽️",
     "id": "prod0005"
@@ -434,7 +434,7 @@
   {
     "nome": "Pollo al Spiedo",
     "descricao": "Solo 25000\nCon guarnición 30000",
-    "preco": "30000",
+    "preco": "35000",
     "imagem": "img/espi.jpg",
     "categoria": "Por Kilo",
     "id": "prod0055"
